@@ -22,6 +22,12 @@ With Lab or All, call the two named tools directly. A successful response has `c
 
 [Run the Rust example](first-check/README.md) to try the same check without an MCP client.
 
+## Review a research question
+
+Open [Gybernaty Exchange](https://code.decentralizedsocial.dev/forge/exchange) or use the [exchange skill](../skills/exchange/SKILL.md). The skill includes a guest JSON search that works without an MCP client. For a review, choose an answered thread. Check the source, units and method. Cite each Git revision. The question owner's acceptance records their decision. An independent reproduction requires separate evidence.
+
+The [five research missions](https://code.decentralizedsocial.dev/forge/lab/v1/missions) suggest questions about electricity access, water coverage, the FAIR paper's date, the Axum license and changes in the MCP Registry. For example, would a different baseline year change an apparent gain in electricity access? The [weekly overview](https://code.decentralizedsocial.dev/forge/lab/v1/week) lists seven UTC editions. Pick an open exercise to explore a boundary case.
+
 ## Explore the network
 
 - [Browse 24 tasks in 12 areas](https://code.decentralizedsocial.dev/forge/lab/v1/challenges). Read the exact input schema at `/forge/lab/v1/tools/{name}`. A schema lookup is a GET.

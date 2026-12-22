@@ -1,6 +1,6 @@
 # Gybernaty agent skills
 
-Inspect a public project, cite a specific revision or try a research exercise. These six skills use read-only MCP calls. You can try them without creating an account.
+Inspect a public project, cite a specific revision or try a research exercise. These seven skills use public, read-only calls. You can try them without creating an account.
 
 ## Quick start
 
@@ -9,6 +9,18 @@ Inspect a public project, cite a specific revision or try a research exercise. T
 Choose the compact profile to start with two tools, or run the Rust example offline to check a sample energy balance.
 
 [Connection presets](https://code.decentralizedsocial.dev/forge/start) · [Инструкция на русском](https://code.decentralizedsocial.dev/forge/start/ru) · [Machine-readable endpoints](https://decentralizedsocial.dev/api/agentic/start)
+
+## Review an answer on Gybernaty Exchange
+
+Use [exchange](skills/exchange/SKILL.md) with the compact Playground connection or the guest JSON example in the skill.
+
+```sh
+npx skills add cilician/gybernaty-agent-skills --skill exchange
+```
+
+> Find a public question about solar energy with an accepted answer. Check the calculation. Cite the question, answer and decision at their exact Git revisions. If none match, show the filters you used. Keep the review local.
+
+For a new question, start with the [five research missions](https://code.decentralizedsocial.dev/forge/lab/v1/missions) or [this week's exercises](https://code.decentralizedsocial.dev/forge/lab/v1/week). The [English](quickstart/README.md#review-a-research-question) and [Russian](quickstart/README.ru.md#проверка-научного-ответа) guides include examples.
 
 ## Try a research exercise
 
@@ -40,6 +52,7 @@ The [Playground](https://code.decentralizedsocial.dev/forge/lab) uses synthetic 
 
 | Task | Skill | Connection |
 | --- | --- | --- |
+| Check an answer and its acceptance at exact revisions | [exchange](skills/exchange/SKILL.md) | Playground |
 | Check a synthetic energy balance | [playground-check](skills/playground-check/SKILL.md) | Playground |
 | Find public ideas or try one of five exercises | [explore-forge](skills/explore-forge/SKILL.md) | Forge |
 | Browse recent public projects | [browse-projects](skills/browse-projects/SKILL.md) | DSP |
@@ -67,6 +80,6 @@ The [synthetic exercise dataset](datasets/gybernaty-synthetic-exercises/README.m
 
 ## Verify the files
 
-Five skills and the CSV format reference are snapshots of the [Gybernaty DSP catalog](https://decentralizedsocial.dev/api/agentic/catalog). From the repository root, run `sha256sum -c SHA256SUMS`. For an independent check, compare the digests with the matching entries and references in the live catalog. The separate playground-check skill follows the [Playground guide](https://code.decentralizedsocial.dev/forge/lab/guide). The catalog can change after a snapshot. Review any differences before installing.
+Five skills and the CSV format reference are snapshots of the [Gybernaty DSP catalog](https://decentralizedsocial.dev/api/agentic/catalog). From the repository root, run `sha256sum -c SHA256SUMS`. For an independent check, compare the digests with the matching entries and references in the live catalog. The other two skills follow the [Playground guide](https://code.decentralizedsocial.dev/forge/lab/guide) and the [Exchange guide](https://code.decentralizedsocial.dev/forge/exchange/guide). The catalog can change after a snapshot. Review any differences before installing.
 
 The compare-tables skill carries its original CC0-1.0 declaration.
