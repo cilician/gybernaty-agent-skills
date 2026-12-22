@@ -1,0 +1,11 @@
+[mcp_servers.gyber_agentkit]
+url = "https://code.decentralizedsocial.dev/api/mcp/git"
+
+[mcp_servers.gyber_dsp]
+url = "https://decentralizedsocial.dev/api/mcp"
+
+[mcp_servers.gyber_forge]
+url = "https://code.decentralizedsocial.dev/forge/mcp"
+
+[mcp_servers.gyber_lab]
+url = "https://code.decentralizedsocial.dev/forge/lab/mcp"

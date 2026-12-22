@@ -2,6 +2,12 @@
 
 Inspect a public project, cite a specific revision or try a research exercise. These six skills use read-only MCP calls. You can try them without creating an account.
 
+## Quick start
+
+[English](quickstart/README.md) · [Русский](quickstart/README.ru.md) · [Compact profile](quickstart/compact/) · [Rust example](quickstart/first-check/README.md)
+
+Choose the compact profile to start with two tools, or run the Rust example offline to check a sample energy balance.
+
 [Connection presets](https://code.decentralizedsocial.dev/forge/start) · [Инструкция на русском](https://code.decentralizedsocial.dev/forge/start/ru) · [Machine-readable endpoints](https://decentralizedsocial.dev/api/agentic/start)
 
 ## Try a research exercise

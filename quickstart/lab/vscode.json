@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "gyber_lab": {
+      "type": "http",
+      "url": "https://code.decentralizedsocial.dev/forge/lab/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "gyber_agentkit": {
+      "type": "http",
+      "url": "https://code.decentralizedsocial.dev/api/mcp/git"
+    },
+    "gyber_dsp": {
+      "type": "http",
+      "url": "https://decentralizedsocial.dev/api/mcp"
+    },
+    "gyber_forge": {
+      "type": "http",
+      "url": "https://code.decentralizedsocial.dev/forge/mcp"
+    },
+    "gyber_lab": {
+      "type": "http",
+      "url": "https://code.decentralizedsocial.dev/forge/lab/mcp"
+    }
+  }
+}
