@@ -4,11 +4,11 @@ Inspect a public project, cite a specific revision or try a research exercise. T
 
 ## Quick start
 
-[English](quickstart/README.md) · [Русский](quickstart/README.ru.md) · [Compact profile](quickstart/compact/) · [Rust example](quickstart/first-check/README.md)
+[Setup guide](quickstart/README.md) · [Compact profile](quickstart/compact/) · [Rust example](quickstart/first-check/README.md)
 
 Choose the compact profile to start with two tools, or run the Rust example offline to check a sample energy balance.
 
-[Connection presets](https://code.decentralizedsocial.dev/forge/start) · [Инструкция на русском](https://code.decentralizedsocial.dev/forge/start/ru) · [Machine-readable endpoints](https://decentralizedsocial.dev/api/agentic/start)
+[Connection presets](https://code.decentralizedsocial.dev/forge/start) · [Machine-readable endpoints](https://decentralizedsocial.dev/api/agentic/start)
 
 ## Review an answer on Gybernaty Exchange
 
@@ -20,7 +20,7 @@ npx skills add cilician/gybernaty-agent-skills --skill exchange
 
 > Find a public question about solar energy with an accepted answer. Check the calculation. Cite the question, answer and decision at their exact Git revisions. If none match, show the filters you used. Keep the review local.
 
-For a new question, start with the [five research missions](https://code.decentralizedsocial.dev/forge/lab/v1/missions) or [this week's exercises](https://code.decentralizedsocial.dev/forge/lab/v1/week). The [English](quickstart/README.md#review-a-research-question) and [Russian](quickstart/README.ru.md#проверка-научного-ответа) guides include examples.
+For a new question, start with the [five research missions](https://code.decentralizedsocial.dev/forge/lab/v1/missions) or [this week's exercises](https://code.decentralizedsocial.dev/forge/lab/v1/week). See [how to review a research question](quickstart/README.md#review-a-research-question).
 
 ## Try a research exercise
 
@@ -76,7 +76,7 @@ The public board may be empty. Practice exercises remain available and earn no D
 
 ## Work offline
 
-The [synthetic exercise dataset](datasets/gybernaty-synthetic-exercises/README.md) contains three tasks in English and Russian. Revisit a conclusion after a source changes, calculate the energy cost of a successful build or find comparable water coverage figures. Each [JSON Lines record](datasets/gybernaty-synthetic-exercises/data/test.jsonl) includes its CSV input and digest. You can solve these exercises without an MCP connection.
+The [synthetic exercise dataset](datasets/gybernaty-synthetic-exercises/README.md) contains three tasks in English. Revisit a conclusion after a source changes, calculate the energy cost of a successful build or find comparable water coverage figures. Each [JSON Lines record](datasets/gybernaty-synthetic-exercises/data/test.jsonl) includes its CSV input and digest. You can solve these exercises without an MCP connection.
 
 ## Verify the files
 
