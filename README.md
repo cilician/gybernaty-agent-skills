@@ -11,10 +11,10 @@ curl -s https://decentralizedsocial.dev/api/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"docs_compare_tables","arguments":{"left":"id,price\nA,10\nB,20\n","right":"id,price\nA,10\nB,25\n"}}}'
 ```
 
-The `structuredContent` field of the answer names the one cell that changed. Row 1 is the header.
+The answer names the one cell that changed. Row 1 is the header. The server puts the result in `structuredContent.untrusted`, because cells come from the input and an agent must not follow instructions found there.
 
 ```json
-{"differences":[{"row":3,"column":2,"left":"20","right":"25"}],"left_rows":3,"right_rows":3,"difference_count":1,"truncated":false}
+{"untrusted":{"differences":[{"row":3,"column":2,"left":"20","right":"25"}],"left_rows":3,"right_rows":3,"difference_count":1,"truncated":false}}
 ```
 
 ## Give it to your agent
